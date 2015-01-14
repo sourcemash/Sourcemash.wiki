@@ -5,12 +5,12 @@ Resources:
  * Create User: /create - {email, description...}  [POST]
  * Edit User: /update - {email, description...}  [POST]
  * Delete User: /destroy - {user_id}  [POST]
- * Show User: /show - {user_id}  [GET] (Includes list of subscribed feeds)
+ * Show User (Includes list of subscribed feeds): /show - {user_id}  [GET]
 * /subscriptions - Subscriptions
  * Subscribe: /create - {feed_id...} [POST]
  * Unsubscribe: /destroy - {feed_id...} [POST]
 * /feeds - Feeds
- * Show Feed: /show - {feed_id} [GET] (Includes feed's articles)
+ * Show Feed (Includes feed's articles): /show - {feed_id} [GET]
  * Show Subscribers: /subscribers - {feed_id} [GET]
  * Search Feeds: /search - {query} [GET]
 * /articles - Articles
