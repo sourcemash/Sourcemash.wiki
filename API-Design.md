@@ -10,9 +10,11 @@ Resources:
  * Subscribe: /create - {feed_id...} [POST]
  * Unsubscribe: /destroy - {feed_id...} [DELETE]
 * /feeds - Feeds
- * Show Feed (Includes feed's articles): /show - {feed_id} [GET]
- * Show Subscribers: /subscribers - {feed_id} [GET]
  * Show All Feeds: / - {} [GET]
+ * Show Feed (Includes feed's articles): {feed_id}/ [GET]
+ * Show Subscribers: {feed_id}/subscribers [GET]
+ * Subscribe: {feed_id}/subscribers [POST]
+ * Unsubscribe: {feed_id}/subscribers [DELETE]
 * /articles - Articles
  * Show Article: /show - {article_id} [GET]
 
