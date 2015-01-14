@@ -3,16 +3,16 @@ BaseURL: infovour.com/api/v1/
 Resources:
 * /users - Users
  * Create User: /create - {email, description...}  [POST]
- * Edit User: /update - {email, description...}  [POST]
- * Delete User: /destroy - {user_id}  [POST]
+ * Edit User: /update - {email, description...}  [PUT]
+ * Delete User: /destroy - {user_id}  [DELETE]
  * Show User (Includes list of subscribed feeds): /show - {user_id}  [GET]
 * /subscriptions - Subscriptions
  * Subscribe: /create - {feed_id...} [POST]
- * Unsubscribe: /destroy - {feed_id...} [POST]
+ * Unsubscribe: /destroy - {feed_id...} [DELETE]
 * /feeds - Feeds
  * Show Feed (Includes feed's articles): /show - {feed_id} [GET]
  * Show Subscribers: /subscribers - {feed_id} [GET]
- * Search Feeds: /search - {query} [GET]
+ * Show All Feeds: / - {} [GET]
 * /articles - Articles
  * Show Article: /show - {article_id} [GET]
 
