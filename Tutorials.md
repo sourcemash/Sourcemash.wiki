@@ -4,3 +4,5 @@
 [Flask RESTful API Tutorial:] (http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-flask-restful)
 * Describes how to build an effective API using Flask RESTful
 
+[Nose Test Docs:] (https://nose.readthedocs.org/en/latest/#)
+* Documentation for nosetests, Python unittest wrapper
