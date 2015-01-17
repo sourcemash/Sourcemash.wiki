@@ -6,6 +6,15 @@ Flask
 [Flask RESTful API Tutorial:] (http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-flask-restful)
 * Describes how to build an effective API using Flask RESTful
 
+Parsing
+-------
+[Readibility Parser API:] (https://readability.com/developers/api/parser)
+* Documentation for Readability's Parser API for isolating text from webpages 
+* Non-commercial use only
+
+[Python HTMLParser Library:] (https://docs.python.org/2/library/htmlparser.html)
+* Built-in Python library for parsing text & HTML tags, very simple
+
 Testing
 --------
 [Nose Test Docs:] (https://nose.readthedocs.org/en/latest/#)
