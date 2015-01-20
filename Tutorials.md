@@ -16,6 +16,9 @@ Security
 
 [Flask-Security Docs] (https://pythonhosted.org/Flask-Security/api.html)
 
+[Tips for User Login:] (https://www.benburwell.com/posts/your-website-is-not-special-dont-make-visitors-make-accounts/)
+* Gives tips for best user login experience, including using (but not forcing users to use) 3rd party providers, username = email, etc. 
+
 Parsing
 -------
 [Readibility Parser API:] (https://readability.com/developers/api/parser)
