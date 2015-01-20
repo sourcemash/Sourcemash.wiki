@@ -14,7 +14,8 @@ Examples: [Twitter API] (https://dev.twitter.com/rest/public), [Github API] (htt
 Security
 --------
 
-[Flask-Security Docs] (https://pythonhosted.org/Flask-Security/api.html)
+[Flask-Security Docs:] (https://pythonhosted.org/Flask-Security/api.html)
+* Secures database using user_datastore, Roles & Users, and @role_required decorator
 
 [Tips for User Login:] (https://www.benburwell.com/posts/your-website-is-not-special-dont-make-visitors-make-accounts/)
 * Gives tips for best user login experience, including using (but not forcing users to use) 3rd party providers, username = email, etc. 
