@@ -10,6 +10,12 @@ API
 
 Examples: [Twitter API] (https://dev.twitter.com/rest/public), [Github API] (https://developer.github.com/v3/pulls/)
 
+
+Security
+--------
+
+[Flask-Security Docs] (https://pythonhosted.org/Flask-Security/api.html)
+
 Parsing
 -------
 [Readibility Parser API:] (https://readability.com/developers/api/parser)
