@@ -20,6 +20,12 @@ Security
 [Tips for User Login:] (https://www.benburwell.com/posts/your-website-is-not-special-dont-make-visitors-make-accounts/)
 * Gives tips for best user login experience, including using (but not forcing users to use) 3rd party providers, username = email, etc. 
 
+[Flask-Social Docs:] (https://pythonhosted.org/Flask-Social/)
+* Login using Twitter, Facebook, Google & Foursquare
+
+[Flask Social sample-repo] (https://github.com/mattupstate/flask-social-example/tree/master/app)
+* Example app implementation using Flask-Social 
+
 Parsing
 -------
 [Readibility Parser API:] (https://readability.com/developers/api/parser)
