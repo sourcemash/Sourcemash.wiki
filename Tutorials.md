@@ -35,7 +35,18 @@ Parsing
 [Python HTMLParser Library:] (https://docs.python.org/2/library/htmlparser.html)
 * Built-in Python library for parsing text & HTML tags, very simple
 
+Feed Scraping
+-------------
+[Celery] (http://blog.miguelgrinberg.com/post/using-celery-with-flask)
+* Asynchronous task queue tutorial
+
+Hosting
+-------
+[Heroku] (http://heroku.com)
+[Redis] (https://redislabs.com/)
+
 Testing
 --------
 [Nose Test Docs:] (https://nose.readthedocs.org/en/latest/#)
 * Documentation for nosetests, Python unittest wrapper
+[Travis-CI] (https://travis-ci.org/)
