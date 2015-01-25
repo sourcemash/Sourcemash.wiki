@@ -20,8 +20,10 @@ Security
 [Tips for User Login:] (https://www.benburwell.com/posts/your-website-is-not-special-dont-make-visitors-make-accounts/)
 * Gives tips for best user login experience, including using (but not forcing users to use) 3rd party providers, username = email, etc. 
 
+[Testing Login/Logout] (http://flask.pocoo.org/docs/0.10/testing/#logging-in-and-out)
+
 [Flask-Social Docs:] (https://pythonhosted.org/Flask-Social/)
-* Login using Twitter, Facebook, Google & Foursquare
+* Login using third-party authentication: Twitter, Facebook, Google & Foursquare
 
 [Flask Social sample-repo] (https://github.com/mattupstate/flask-social-example/tree/master/app)
 * Example app implementation using Flask-Social 
@@ -43,6 +45,7 @@ Feed Scraping
 Hosting
 -------
 [Heroku] (http://heroku.com)
+
 [Redis] (https://redislabs.com/)
 
 Testing
