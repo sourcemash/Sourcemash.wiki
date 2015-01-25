@@ -50,3 +50,8 @@ Testing
 [Nose Test Docs:] (https://nose.readthedocs.org/en/latest/#)
 * Documentation for nosetests, Python unittest wrapper
 [Travis-CI] (https://travis-ci.org/)
+
+Forms
+------
+[WTForms Crash Course:] (http://wtforms.simplecodes.com/docs/1.0.1/crash_course.html)
+* Short tutorial on how WTForms works and how to use them for login, registration, etc.
