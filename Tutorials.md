@@ -28,6 +28,11 @@ Security
 [Flask Social sample-repo] (https://github.com/mattupstate/flask-social-example/tree/master/app)
 * Example app implementation using Flask-Social 
 
+BackboneJS
+----------
+[Backbone Todo Repo:] https://github.com/kevinbeaty/flask-todomvc
+* Example implementation and tutorial of building a backbone-driven app
+
 Parsing
 -------
 [Readibility Parser API:] (https://readability.com/developers/api/parser)
